@@ -1,0 +1,17 @@
+{
+  "name": "doc-terms-privacy-plain-summary",
+  "displayName": "Drafting Plain-Language Privacy Summaries and Data Usage Disclosures (Soạn tóm tắt quyền riêng tư và công bố sử dụng dữ liệu dễ hiểu)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/doc-terms-privacy-plain-summary",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Drafting Plain-Language Privacy Summaries and Data Usage Disclosures | Soạn tóm tắt quyền riêng tư và công bố sử dụng dữ liệu dễ hiểu - Soạn thảo bản tóm tắt quyền riêng tư nhiều lớp",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply doc-terms-privacy-plain-summary (Soạn tóm tắt quyền riêng tư và công bố sử dụng dữ liệu dễ hiểu) to my current task",
+    "Validate inputs and checklist for doc-terms-privacy-plain-summary"
+  ]
+}
